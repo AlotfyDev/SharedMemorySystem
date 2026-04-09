@@ -1,0 +1,2 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\\Tools\\VsDevCmd.bat" -archAamd64 -host_arc\ls\MSVC\14.44.35207\bin\\Hostx64archAamd64 -host_arc\VC\Tools\MSVC\14.44.35207\\x64\\clang_rt.asan_dynamic-x86_64.dll" co07\bc`ake -Srtifacts\_vs_smoke\\" -print_final_stats=1 -timeout=5 -max_len=4096

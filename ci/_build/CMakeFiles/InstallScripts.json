@@ -1,0 +1,16 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/_deps/googletest/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/_deps/googletest/googlemock/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/_deps/googletest/googletest/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/gtest/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/abi_hardening/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/ffi/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/perf/cmake_install.cmake",
+		"D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/durability/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

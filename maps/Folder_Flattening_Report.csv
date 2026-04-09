@@ -1,0 +1,6 @@
+area,rule_applied,before,after,status,notes
+cxx_interop_src,single-file subfolder flatten,src/interop/thin_c_abi/src/Thin_C_Abi_* one-file dirs,src/interop/thin_c_abi/src/*.cpp + thin_c_abi_internal_bridge.hpp,completed,empty scaffold dirs removed where safe
+cxx_interop_include,single-file subfolder flatten,src/interop/thin_c_abi/include/Thin_C_Abi_* one-file dirs,src/interop/thin_c_abi/include/*.h plus include/thin_c_abi canonical wrappers,completed,kept Thin_C_Abi_Result_H because it has multiple files
+system_actor,single-file subfolder flatten,src/orchestration/system_actor/* one-file dirs,src/orchestration/system_actor/*.hpp,completed,kept multi-file dirs Actor_Result and Composed_Interface
+csharp_ffi,single-file subfolder flatten,bindings/csharp_ffi/* one-file dirs,bindings/csharp_ffi/*.cs,completed,kept multi-file dirs Native and Result
+python_ffi,single-file subfolder flatten,bindings/python_ffi/* one-file dirs,bindings/python_ffi/*.py,completed,imports rewritten to root-level package modules

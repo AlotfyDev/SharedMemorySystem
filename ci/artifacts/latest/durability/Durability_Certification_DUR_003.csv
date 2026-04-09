@@ -1,0 +1,2 @@
+generated_utc,run_id,dur_id,phase,status,expected,actual,notes
+2026-04-09T13:25:54Z,2026-04-09T13:25:54Z,DUR-003,persist_fail,pass,"flush fails with persistence_unavailable","persistence_unavailable","ok"

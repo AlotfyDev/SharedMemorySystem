@@ -1,0 +1,6 @@
+generated_utc,run_id,test_id,status,expected,actual,notes
+2026-04-09T08:51:13Z,20260409T085113Z,PY-E2E-001,pass,OK,0,create handle ok
+2026-04-09T08:51:13Z,20260409T085113Z,PY-E2E-002,pass,OK + actor_id!=0,0 actor_id=1,get actor id
+2026-04-09T08:51:13Z,20260409T085113Z,PY-E2E-003,pass,happy path ok,ok,full lifecycle
+2026-04-09T08:51:13Z,20260409T085113Z,PY-E2E-004,pass,NOT_FOUND,1,detach absent membership
+2026-04-09T08:51:13Z,20260409T085113Z,PY-E2E-005,pass,>=1 record,seen=7,info logger delivery

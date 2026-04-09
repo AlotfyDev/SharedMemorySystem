@@ -1,0 +1,3 @@
+generated_utc,run_id,dur_id,phase,status,expected,actual,notes
+2026-04-09T08:39:58Z,2026-04-09T08:39:58Z,DUR-004,crash_kill,pass,"process terminated","terminated","killed after flush (require_persistence=1)"
+2026-04-09T08:39:58Z,2026-04-09T08:39:58Z,DUR-004,reopen_verify,pass,"pattern matches","pattern matches","ok"

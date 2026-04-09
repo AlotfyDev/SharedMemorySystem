@@ -1,0 +1,52 @@
+# Build outputs
+build/
+artifacts/bin/*.dll
+artifacts/bin/*.exe
+artifacts/bin/*.lib
+artifacts/bin/*.pdb
+artifacts/bin/libstdc++-6.dll
+artifacts/bin/libgcc_s_seh-1.dll
+artifacts/bin/libwinpthread-1.dll
+
+# Validation/temp
+tmp_validation/
+_tmp_validation/
+_tmp_build_repo_oriented_v2/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+
+# .NET
+bin/
+obj/
+
+# Logs
+*.log
+
+# Runtime files
+*.bin
+*.tmp
+
+# Legacy drafts
+01.01_SharedMemorySystem_V2/
+
+# Dependencies (download separately)
+Dependencies/
+
+# Solution file (development only)
+SharedMemory.sln

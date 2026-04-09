@@ -1,0 +1,2 @@
+@echo off
+call "C:\Pzz_mt_smoke" -G "NMake Makefiles" mDCMAKE_C_COMPBridgeVSC\SharedMemory\Ds\\VsDevCmd.bat"DrAven\tmp_validation\build_fuzz_mt_smoke" -G "NMake Makefiles" mDCMAKE_C_COMPILER="D:\CppBridgeable_

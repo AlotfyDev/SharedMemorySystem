@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="45"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="1"
+	timestamp="2026-04-09T09:12:54"
+	>
+	<testcase name="UT_SEG_001.AllocateSizeZeroIsInvalidArgument" classname="UT_SEG_001.AllocateSizeZeroIsInvalidArgument" time="0.0186871" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_001.AllocateSizeZeroIsInvalidArgument
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_001
+[ RUN      ] UT_SEG_001.AllocateSizeZeroIsInvalidArgument
+[       OK ] UT_SEG_001.AllocateSizeZeroIsInvalidArgument (0 ms)
+[----------] 1 test from UT_SEG_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_003.AllocateInsufficientSpace" classname="UT_SEG_003.AllocateInsufficientSpace" time="0.0203952" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_003.AllocateInsufficientSpace
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_003
+[ RUN      ] UT_SEG_003.AllocateInsufficientSpace
+[       OK ] UT_SEG_003.AllocateInsufficientSpace (0 ms)
+[----------] 1 test from UT_SEG_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_002.AllocateAlreadyExistsDoesNotCorruptExtents" classname="UT_SEG_002.AllocateAlreadyExistsDoesNotCorruptExtents" time="0.0177932" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_002.AllocateAlreadyExistsDoesNotCorruptExtents
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_002
+[ RUN      ] UT_SEG_002.AllocateAlreadyExistsDoesNotCorruptExtents
+[       OK ] UT_SEG_002.AllocateAlreadyExistsDoesNotCorruptExtents (0 ms)
+[----------] 1 test from UT_SEG_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_004.FreeMergesAdjacentExtentsAndReusesDeterministically" classname="UT_SEG_004.FreeMergesAdjacentExtentsAndReusesDeterministically" time="0.019753" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_004.FreeMergesAdjacentExtentsAndReusesDeterministically
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_004
+[ RUN      ] UT_SEG_004.FreeMergesAdjacentExtentsAndReusesDeterministically
+[       OK ] UT_SEG_004.FreeMergesAdjacentExtentsAndReusesDeterministically (0 ms)
+[----------] 1 test from UT_SEG_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_005.FreeAttachedSegmentRejected" classname="UT_SEG_005.FreeAttachedSegmentRejected" time="0.0265039" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_005.FreeAttachedSegmentRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_005
+[ RUN      ] UT_SEG_005.FreeAttachedSegmentRejected
+[       OK ] UT_SEG_005.FreeAttachedSegmentRejected (0 ms)
+[----------] 1 test from UT_SEG_005 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_006.AttachRequiresPackageAndSegmentExist" classname="UT_SEG_006.AttachRequiresPackageAndSegmentExist" time="0.0349679" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_006.AttachRequiresPackageAndSegmentExist
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_006
+[ RUN      ] UT_SEG_006.AttachRequiresPackageAndSegmentExist
+[       OK ] UT_SEG_006.AttachRequiresPackageAndSegmentExist (0 ms)
+[----------] 1 test from UT_SEG_006 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_007.AttachRejectsDuplicateMembership" classname="UT_SEG_007.AttachRejectsDuplicateMembership" time="0.0454949" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_007.AttachRejectsDuplicateMembership
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_007
+[ RUN      ] UT_SEG_007.AttachRejectsDuplicateMembership
+[       OK ] UT_SEG_007.AttachRejectsDuplicateMembership (0 ms)
+[----------] 1 test from UT_SEG_007 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_008.AttachRejectsAlreadyAttachedSegmentAsInvalidState" classname="UT_SEG_008.AttachRejectsAlreadyAttachedSegmentAsInvalidState" time="0.0236669" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_008.AttachRejectsAlreadyAttachedSegmentAsInvalidState
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_008
+[ RUN      ] UT_SEG_008.AttachRejectsAlreadyAttachedSegmentAsInvalidState
+[       OK ] UT_SEG_008.AttachRejectsAlreadyAttachedSegmentAsInvalidState (0 ms)
+[----------] 1 test from UT_SEG_008 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_009.DeletePackageBlockedWhenNonEmpty" classname="UT_SEG_009.DeletePackageBlockedWhenNonEmpty" time="0.0435172" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_009.DeletePackageBlockedWhenNonEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_009
+[ RUN      ] UT_SEG_009.DeletePackageBlockedWhenNonEmpty
+[       OK ] UT_SEG_009.DeletePackageBlockedWhenNonEmpty (0 ms)
+[----------] 1 test from UT_SEG_009 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_SEG_010.EmptyForDeletionGatingIsConsistent" classname="UT_SEG_010.EmptyForDeletionGatingIsConsistent" time="0.113981" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_SEG_010.EmptyForDeletionGatingIsConsistent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_SEG_010
+[ RUN      ] UT_SEG_010.EmptyForDeletionGatingIsConsistent
+[       OK ] UT_SEG_010.EmptyForDeletionGatingIsConsistent (0 ms)
+[----------] 1 test from UT_SEG_010 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_PKG_001.DuplicateMembershipRejected" classname="UT_PKG_001.DuplicateMembershipRejected" time="0.0413541" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_PKG_001.DuplicateMembershipRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_PKG_001
+[ RUN      ] UT_PKG_001.DuplicateMembershipRejected
+[       OK ] UT_PKG_001.DuplicateMembershipRejected (0 ms)
+[----------] 1 test from UT_PKG_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_PKG_002.DetachAbsentMembershipNotFound" classname="UT_PKG_002.DetachAbsentMembershipNotFound" time="0.0373731" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_PKG_002.DetachAbsentMembershipNotFound
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_PKG_002
+[ RUN      ] UT_PKG_002.DetachAbsentMembershipNotFound
+[       OK ] UT_PKG_002.DetachAbsentMembershipNotFound (0 ms)
+[----------] 1 test from UT_PKG_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_PKG_003.EmptyTrueIffMembershipCountIsZero" classname="UT_PKG_003.EmptyTrueIffMembershipCountIsZero" time="0.0315421" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_PKG_003.EmptyTrueIffMembershipCountIsZero
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_PKG_003
+[ RUN      ] UT_PKG_003.EmptyTrueIffMembershipCountIsZero
+[       OK ] UT_PKG_003.EmptyTrueIffMembershipCountIsZero (0 ms)
+[----------] 1 test from UT_PKG_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_001.FileBackedPolicyWithoutPathRejected" classname="UT_MAP_001.FileBackedPolicyWithoutPathRejected" time="0.115562" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_001.FileBackedPolicyWithoutPathRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_001
+[ RUN      ] UT_MAP_001.FileBackedPolicyWithoutPathRejected
+[       OK ] UT_MAP_001.FileBackedPolicyWithoutPathRejected (0 ms)
+[----------] 1 test from UT_MAP_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_003.OpenRequiresRuntimeCapacity" classname="UT_MAP_003.OpenRequiresRuntimeCapacity" time="0.0268935" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_003.OpenRequiresRuntimeCapacity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_003
+[ RUN      ] UT_MAP_003.OpenRequiresRuntimeCapacity
+[       OK ] UT_MAP_003.OpenRequiresRuntimeCapacity (0 ms)
+[----------] 1 test from UT_MAP_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_004.ReadinessProjectionOpenClose" classname="UT_MAP_004.ReadinessProjectionOpenClose" time="0.0492882" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_004.ReadinessProjectionOpenClose
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_004
+[ RUN      ] UT_MAP_004.ReadinessProjectionOpenClose
+[       OK ] UT_MAP_004.ReadinessProjectionOpenClose (0 ms)
+[----------] 1 test from UT_MAP_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_002.ConfigureAfterOpenRejected" classname="UT_MAP_002.ConfigureAfterOpenRejected" time="0.0244765" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_002.ConfigureAfterOpenRejected
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_002
+[ RUN      ] UT_MAP_002.ConfigureAfterOpenRejected
+[       OK ] UT_MAP_002.ConfigureAfterOpenRejected (0 ms)
+[----------] 1 test from UT_MAP_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_005.CreateSegmentorAlreadyExists" classname="UT_MAP_005.CreateSegmentorAlreadyExists" time="0.0298145" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_005.CreateSegmentorAlreadyExists
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_005
+[ RUN      ] UT_MAP_005.CreateSegmentorAlreadyExists
+[       OK ] UT_MAP_005.CreateSegmentorAlreadyExists (0 ms)
+[----------] 1 test from UT_MAP_005 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_006.DeletionReadyDependsOnChildren" classname="UT_MAP_006.DeletionReadyDependsOnChildren" time="0.0259528" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_006.DeletionReadyDependsOnChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_006
+[ RUN      ] UT_MAP_006.DeletionReadyDependsOnChildren
+[       OK ] UT_MAP_006.DeletionReadyDependsOnChildren (0 ms)
+[----------] 1 test from UT_MAP_006 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_MAP_007.DeleteSegmentorBlockedWhenNotEmptyForDeletion" classname="UT_MAP_007.DeleteSegmentorBlockedWhenNotEmptyForDeletion" time="0.0200917" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_MAP_007.DeleteSegmentorBlockedWhenNotEmptyForDeletion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_MAP_007
+[ RUN      ] UT_MAP_007.DeleteSegmentorBlockedWhenNotEmptyForDeletion
+[       OK ] UT_MAP_007.DeleteSegmentorBlockedWhenNotEmptyForDeletion (0 ms)
+[----------] 1 test from UT_MAP_007 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ADM_001.CreateMapperAlreadyExists" classname="UT_ADM_001.CreateMapperAlreadyExists" time="0.0195181" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ADM_001.CreateMapperAlreadyExists
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ADM_001
+[ RUN      ] UT_ADM_001.CreateMapperAlreadyExists
+[       OK ] UT_ADM_001.CreateMapperAlreadyExists (0 ms)
+[----------] 1 test from UT_ADM_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ADM_002.DeleteUnknownMapperNotFound" classname="UT_ADM_002.DeleteUnknownMapperNotFound" time="0.0267939" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ADM_002.DeleteUnknownMapperNotFound
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ADM_002
+[ RUN      ] UT_ADM_002.DeleteUnknownMapperNotFound
+[       OK ] UT_ADM_002.DeleteUnknownMapperNotFound (0 ms)
+[----------] 1 test from UT_ADM_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ADM_003.DeleteMapperBlockedByChildren" classname="UT_ADM_003.DeleteMapperBlockedByChildren" time="0.0205972" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ADM_003.DeleteMapperBlockedByChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ADM_003
+[ RUN      ] UT_ADM_003.DeleteMapperBlockedByChildren
+[       OK ] UT_ADM_003.DeleteMapperBlockedByChildren (0 ms)
+[----------] 1 test from UT_ADM_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ADM_004.MapperIdsOnlyLive" classname="UT_ADM_004.MapperIdsOnlyLive" time="0.0171523" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ADM_004.MapperIdsOnlyLive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ADM_004
+[ RUN      ] UT_ADM_004.MapperIdsOnlyLive
+[       OK ] UT_ADM_004.MapperIdsOnlyLive (0 ms)
+[----------] 1 test from UT_ADM_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_ACTOR_001.SurfaceSeparation" classname="IT_ACTOR_001.SurfaceSeparation" time="0.0283447" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_ACTOR_001.SurfaceSeparation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_ACTOR_001
+[ RUN      ] IT_ACTOR_001.SurfaceSeparation
+[       OK ] IT_ACTOR_001.SurfaceSeparation (0 ms)
+[----------] 1 test from IT_ACTOR_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_ACTOR_002.ResultMapping" classname="IT_ACTOR_002.ResultMapping" time="0.019332" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_ACTOR_002.ResultMapping
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_ACTOR_002
+[ RUN      ] IT_ACTOR_002.ResultMapping
+[       OK ] IT_ACTOR_002.ResultMapping (0 ms)
+[----------] 1 test from IT_ACTOR_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_ACTOR_003.ComposedHappyPathDelegationEquivalence" classname="IT_ACTOR_003.ComposedHappyPathDelegationEquivalence" time="0.0194755" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_ACTOR_003.ComposedHappyPathDelegationEquivalence
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_ACTOR_003
+[ RUN      ] IT_ACTOR_003.ComposedHappyPathDelegationEquivalence
+[       OK ] IT_ACTOR_003.ComposedHappyPathDelegationEquivalence (0 ms)
+[----------] 1 test from IT_ACTOR_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ABI_001.ActorTokenSemantics_IdsOnly" classname="UT_ABI_001.ActorTokenSemantics_IdsOnly" time="0.0213791" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ABI_001.ActorTokenSemantics_IdsOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ABI_001
+[ RUN      ] UT_ABI_001.ActorTokenSemantics_IdsOnly
+[       OK ] UT_ABI_001.ActorTokenSemantics_IdsOnly (0 ms)
+[----------] 1 test from UT_ABI_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ABI_002.NullInvalidArgumentValidation" classname="UT_ABI_002.NullInvalidArgumentValidation" time="0.0263416" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ABI_002.NullInvalidArgumentValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ABI_002
+[ RUN      ] UT_ABI_002.NullInvalidArgumentValidation
+[       OK ] UT_ABI_002.NullInvalidArgumentValidation (0 ms)
+[----------] 1 test from UT_ABI_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ABI_003.ViewStructureStability_NoGarbageBytes" classname="UT_ABI_003.ViewStructureStability_NoGarbageBytes" time="0.0243417" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ABI_003.ViewStructureStability_NoGarbageBytes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ABI_003
+[ RUN      ] UT_ABI_003.ViewStructureStability_NoGarbageBytes
+[       OK ] UT_ABI_003.ViewStructureStability_NoGarbageBytes (0 ms)
+[----------] 1 test from UT_ABI_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="UT_ABI_004.LoggingCallbackContract_Delivery" classname="UT_ABI_004.LoggingCallbackContract_Delivery" time="0.0173815" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = UT_ABI_004.LoggingCallbackContract_Delivery
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from UT_ABI_004
+[ RUN      ] UT_ABI_004.LoggingCallbackContract_Delivery
+[       OK ] UT_ABI_004.LoggingCallbackContract_Delivery (0 ms)
+[----------] 1 test from UT_ABI_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_001.HappyPathFullStackLifecycle" classname="IT_INT_001.HappyPathFullStackLifecycle" time="0.0183139" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_001.HappyPathFullStackLifecycle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_001
+[ RUN      ] IT_INT_001.HappyPathFullStackLifecycle
+[       OK ] IT_INT_001.HappyPathFullStackLifecycle (0 ms)
+[----------] 1 test from IT_INT_001 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_002.DeletionGating_MapperBlockedByChildren" classname="IT_INT_002.DeletionGating_MapperBlockedByChildren" time="0.0194721" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_002.DeletionGating_MapperBlockedByChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_002
+[ RUN      ] IT_INT_002.DeletionGating_MapperBlockedByChildren
+[       OK ] IT_INT_002.DeletionGating_MapperBlockedByChildren (0 ms)
+[----------] 1 test from IT_INT_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_003.DeletionGating_SegmentorBlockedByChildren" classname="IT_INT_003.DeletionGating_SegmentorBlockedByChildren" time="0.0202246" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_003.DeletionGating_SegmentorBlockedByChildren
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_003
+[ RUN      ] IT_INT_003.DeletionGating_SegmentorBlockedByChildren
+[       OK ] IT_INT_003.DeletionGating_SegmentorBlockedByChildren (0 ms)
+[----------] 1 test from IT_INT_003 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_004.DeletionGating_PackageNonEmptyBlocksDelete" classname="IT_INT_004.DeletionGating_PackageNonEmptyBlocksDelete" time="0.0205582" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_004.DeletionGating_PackageNonEmptyBlocksDelete
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_004
+[ RUN      ] IT_INT_004.DeletionGating_PackageNonEmptyBlocksDelete
+[       OK ] IT_INT_004.DeletionGating_PackageNonEmptyBlocksDelete (0 ms)
+[----------] 1 test from IT_INT_004 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_005.AttachedSegmentPreventsFree" classname="IT_INT_005.AttachedSegmentPreventsFree" time="0.0239467" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_005.AttachedSegmentPreventsFree
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_005
+[ RUN      ] IT_INT_005.AttachedSegmentPreventsFree
+[       OK ] IT_INT_005.AttachedSegmentPreventsFree (0 ms)
+[----------] 1 test from IT_INT_005 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_006.DuplicateMembershipGuard" classname="IT_INT_006.DuplicateMembershipGuard" time="0.0190551" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_006.DuplicateMembershipGuard
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_006
+[ RUN      ] IT_INT_006.DuplicateMembershipGuard
+[       OK ] IT_INT_006.DuplicateMembershipGuard (0 ms)
+[----------] 1 test from IT_INT_006 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_007.DetachAbsentMembershipGuard" classname="IT_INT_007.DetachAbsentMembershipGuard" time="0.0174841" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_007.DetachAbsentMembershipGuard
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_007
+[ RUN      ] IT_INT_007.DetachAbsentMembershipGuard
+[       OK ] IT_INT_007.DetachAbsentMembershipGuard (0 ms)
+[----------] 1 test from IT_INT_007 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_008.AllocationCapacityEnforcement" classname="IT_INT_008.AllocationCapacityEnforcement" time="0.0195654" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_008.AllocationCapacityEnforcement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_008
+[ RUN      ] IT_INT_008.AllocationCapacityEnforcement
+[       OK ] IT_INT_008.AllocationCapacityEnforcement (0 ms)
+[----------] 1 test from IT_INT_008 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_009.ExtentMergeAndReuse" classname="IT_INT_009.ExtentMergeAndReuse" time="0.110186" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_009.ExtentMergeAndReuse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_009
+[ RUN      ] IT_INT_009.ExtentMergeAndReuse
+[       OK ] IT_INT_009.ExtentMergeAndReuse (0 ms)
+[----------] 1 test from IT_INT_009 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_010.FileBackedReadinessProjection" classname="IT_INT_010.FileBackedReadinessProjection" time="0.0351184" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_010.FileBackedReadinessProjection
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_010
+[ RUN      ] IT_INT_010.FileBackedReadinessProjection
+[       OK ] IT_INT_010.FileBackedReadinessProjection (1 ms)
+[----------] 1 test from IT_INT_010 (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="IT_INT_011.IdSpaceIsolationBetweenActors" classname="IT_INT_011.IdSpaceIsolationBetweenActors" time="0.0218103" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = IT_INT_011.IdSpaceIsolationBetweenActors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from IT_INT_011
+[ RUN      ] IT_INT_011.IdSpaceIsolationBetweenActors
+[       OK ] IT_INT_011.IdSpaceIsolationBetweenActors (0 ms)
+[----------] 1 test from IT_INT_011 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CT_FFI_001.PythonFfi_IdOnlyDiscipline" classname="CT_FFI_001.PythonFfi_IdOnlyDiscipline" time="0.0316799" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = CT_FFI_001.PythonFfi_IdOnlyDiscipline
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CT_FFI_001
+[ RUN      ] CT_FFI_001.PythonFfi_IdOnlyDiscipline
+[       OK ] CT_FFI_001.PythonFfi_IdOnlyDiscipline (8 ms)
+[----------] 1 test from CT_FFI_001 (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CT_FFI_002.CSharpFfi_IdOnlyDiscipline" classname="CT_FFI_002.CSharpFfi_IdOnlyDiscipline" time="0.0173023" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = CT_FFI_002.CSharpFfi_IdOnlyDiscipline
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CT_FFI_002
+[ RUN      ] CT_FFI_002.CSharpFfi_IdOnlyDiscipline
+[       OK ] CT_FFI_002.CSharpFfi_IdOnlyDiscipline (0 ms)
+[----------] 1 test from CT_FFI_002 (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="CT_FFI_003.PythonAndCSharpSurfaceParity" classname="CT_FFI_003.PythonAndCSharpSurfaceParity" time="0.0930456" status="run">
+		<properties/>
+		<system-out>Running main() from D:/CppBridgeVSC/SharedMemory/Dependencies/googletest/googletest-1.14.0/googletest/src/gtest_main.cc
+Note: Google Test filter = CT_FFI_003.PythonAndCSharpSurfaceParity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from CT_FFI_003
+[ RUN      ] CT_FFI_003.PythonAndCSharpSurfaceParity
+[       OK ] CT_FFI_003.PythonAndCSharpSurfaceParity (75 ms)
+[----------] 1 test from CT_FFI_003 (75 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (75 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+</testsuite>

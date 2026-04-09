@@ -1,0 +1,6 @@
+generated_utc,run_id,test_id,status,expected,actual,notes
+2026-04-09T08:51:20Z,20260409T085120Z,CS-E2E-001,pass,OK,0,create handle ok
+2026-04-09T08:51:20Z,20260409T085120Z,CS-E2E-002,pass,OK + actor_id!=0,0 actor_id=1,get actor id
+2026-04-09T08:51:20Z,20260409T085120Z,CS-E2E-003,pass,happy path ok,ok,create_open_mapper=Ok mapper=1;create_seg_pkg=Ok seg=1 pkg=1;alloc_attach=Ok segId=1;detach_free=Ok;delete_pkg=Ok;delete_seg=Ok;close_mapper=Ok;delete_mapper=Ok
+2026-04-09T08:51:20Z,20260409T085120Z,CS-E2E-004,pass,NOT_FOUND,1,detach absent membership
+2026-04-09T08:51:20Z,20260409T085120Z,CS-E2E-005,pass,>=1 record,seen=4,info logger delivery

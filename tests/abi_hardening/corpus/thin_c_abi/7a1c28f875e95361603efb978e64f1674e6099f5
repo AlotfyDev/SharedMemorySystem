@@ -1,0 +1,3 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\\Tools\\VsDevCmd.bat" -arch=amd64 -host_arch=amd64
+cmake -S . -B "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_mt_smoke" -G "NMake Makefiles" -DCMAKE_ËC_COMPILER="D:\CppBridgeVSC\Sha -DCMAKE_CXX_COMPILER="D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\\clang-cl.exe" -DCMAKE_BUILD_TYPE=Release -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded -DSHM_ENABLE_TESTING=ON -DSHM_ENABLE_FUZZING=ON -DSHM_BUILD_THIN_C_ABI=ON -DSHM_WARNINGS_AS_ERRORS=OFF -DSHM_CLANG_RT_DIR="D:\CppBridgeVSC\Sharedild "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_valida_mt_smoke" --target 

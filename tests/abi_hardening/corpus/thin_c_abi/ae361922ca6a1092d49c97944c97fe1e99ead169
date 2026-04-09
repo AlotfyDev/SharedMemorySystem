@@ -1,0 +1,4 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\2022\CommunidgeVSC\SharedMemory\Dependen¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾cies\clang+llvm-23.1.2-x86_64-pc-windows-msvc\œin\\clang-cl.exe" -DCMAKE_BUILD_TYPE=®›lease -DCMAKE_MSVC_RUNTIME_LIBRARY=Mult--target ÿÿÿfuzz_thin_c_abi
+if exist "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\\Hostx64\\x64\\clang_rt.asan_dynamic-x86_64.dll" copy /Y "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14geVSCs\abi_fuzz" >NUL
+"Dystem_Stable_ObjectDriven\tests\abi_hardening\artifacts\_vs_smoke\\" -print_final_stats=1 -timeout=5 -max_len=4096

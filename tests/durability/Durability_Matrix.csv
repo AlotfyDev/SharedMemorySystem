@@ -1,0 +1,14 @@
+dur_id,phase,action,expected_behavior,notes
+DUR-001,write_flush,write deterministic bytes then flush,flush returns OK and bytes are persisted to file,explicit flush is required for deterministic crash semantics
+DUR-001,crash_kill,terminate process after flush,reopen must still see flushed bytes,crash happens without calling close()
+DUR-001,reopen_verify,reopen mapping and verify bytes match pattern + topology restored,verify must pass,"segmentor/package/segment metadata must be restored too"
+DUR-002,commit_gen1,flush committed metadata generation 1,gen1 must be restorable,establishes baseline journal slot
+DUR-002,crash_mid_commit,terminate during generation 2 commit,gen1 must still be restorable,"crash occurs after blob write but before footer commit"
+DUR-002,reopen_verify,reopen and verify gen1 is present and gen2 is absent,verify must pass,"journal must select last committed generation"
+DUR-003,persist_fail,inject persistence failure then flush,flush must fail deterministically with persistence_unavailable,requires require_persistence=1 (FlushFileBuffers gate)
+DUR-004,write_flush,write deterministic bytes then flush in require_persistence mode,flush returns OK and bytes are durable against crash-after-flush,requires require_persistence=1 + barriers (fflush + FlushFileBuffers)
+DUR-004,crash_kill,terminate process after flush,reopen must still see flushed bytes,simulated crash without close()
+DUR-004,reopen_verify,reopen mapping and verify bytes match pattern + topology restored,verify must pass,"segmentor/package/segment metadata must be restored too"
+DUR-005,commit_gen1,flush committed metadata generation 1 in require_persistence mode,gen1 must be restorable,establishes baseline journal slot
+DUR-005,crash_mid_commit,terminate during generation 2 commit,gen1 must still be restorable,"crash occurs after blob write but before footer commit"
+DUR-005,reopen_verify,reopen and verify gen1 is present and gen2 is absent,verify must pass,"journal must select last committed generation"

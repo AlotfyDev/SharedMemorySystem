@@ -1,0 +1,2 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\n\\clang-cl.exe" -DCMAKE_BUILD_TYPE=ReleaseSHM_WARNINGS_AS_ERRORS=OFF -DSHM_CLANG_RT_DIR="D:\ออออออออออออออออออออออออออออออออออออออออออออออออออออCppBridgeVSC\Sharedild "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_valiza_mt_smoke" --target 

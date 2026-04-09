@@ -1,0 +1,6 @@
+scenario_id,status,expected,actual,notes
+S-001,pass,"THIN_C_ABI_RESULT_INSUFFICIENT_SPACE","THIN_C_ABI_RESULT_INSUFFICIENT_SPACE","allocate size=65 on capacity=64"
+S-002,pass,"THIN_C_ABI_RESULT_DUPLICATE_MEMBERSHIP","THIN_C_ABI_RESULT_DUPLICATE_MEMBERSHIP","second attach on same segment/package"
+S-003,pass,"THIN_C_ABI_RESULT_NOT_FOUND","THIN_C_ABI_RESULT_NOT_FOUND","detach without prior attach"
+S-004,pass,"open: mapper_available=1,backing_ready=1; close: mapper_available=0,backing_ready=0","open(mapper_available=1,backing_ready=1); close(mapper_available=0,backing_ready=0)","file-backed readiness projection"
+S-005,pass,"log callback receives preserved category,event_code,message,ids and value0..value3","received=1,category=3,event_code=9,mapper_id=1,segmentor_id=1,package_id=1,segment_id=1,v0=0,v1=0,v2=0,v3=0","callback capture based on segment attach success event"

@@ -1,0 +1,2 @@
+@echo off
+call "C\:Pzz_mt_smoke" -G "NMauild_fuzz_mt_smoke" -G "NMake Makelfies" mDILER="D:\CppBridgeable_

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="17"
+	failures="0"
+	disabled="0"
+	skipped="17"
+	hostname=""
+	time="0"
+	timestamp="2026-04-09T10:51:13"
+	>
+	<testcase name="shm_unit_segmentor_NOT_BUILT" classname="shm_unit_segmentor_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_unit_segmentor_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_unit_file_mapper_NOT_BUILT" classname="shm_unit_file_mapper_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_unit_file_mapper_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_unit_central_admin_NOT_BUILT" classname="shm_unit_central_admin_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_unit_central_admin_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_it_system_actor_NOT_BUILT" classname="shm_it_system_actor_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_it_system_actor_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_contract_thin_c_abi_NOT_BUILT" classname="shm_contract_thin_c_abi_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_contract_thin_c_abi_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_abi_abuse_thin_c_abi_NOT_BUILT" classname="shm_abi_abuse_thin_c_abi_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_abi_abuse_thin_c_abi_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_abi_prop_thin_c_abi_NOT_BUILT" classname="shm_abi_prop_thin_c_abi_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_abi_prop_thin_c_abi_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_it_cross_component_NOT_BUILT" classname="shm_it_cross_component_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_it_cross_component_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="shm_contract_ffi_NOT_BUILT" classname="shm_contract_ffi_NOT_BUILT" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: shm_contract_ffi_NOT_BUILT</system-out>
+	</testcase>
+	<testcase name="ABI_CAMPAIGN_001" classname="ABI_CAMPAIGN_001" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/abi_hardening/abi_campaign_runner.exe</system-out>
+	</testcase>
+	<testcase name="PERF_CORE_001" classname="PERF_CORE_001" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/perf/bench_core_ops.exe</system-out>
+	</testcase>
+	<testcase name="STRESS_MEM_001" classname="STRESS_MEM_001" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/perf/stress_mem_runner.exe</system-out>
+	</testcase>
+	<testcase name="DUR_001" classname="DUR_001" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/durability/durability_runner.exe</system-out>
+	</testcase>
+	<testcase name="DUR_002" classname="DUR_002" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/durability/durability_runner.exe</system-out>
+	</testcase>
+	<testcase name="DUR_003" classname="DUR_003" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/durability/durability_runner.exe</system-out>
+	</testcase>
+	<testcase name="DUR_004" classname="DUR_004" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/durability/durability_runner.exe</system-out>
+	</testcase>
+	<testcase name="DUR_005" classname="DUR_005" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/ci_smoke/tests/durability/durability_runner.exe</system-out>
+	</testcase>
+</testsuite>

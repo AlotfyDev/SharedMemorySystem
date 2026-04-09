@@ -1,0 +1,2 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\n\\clang-cl.exe"úÿÿÿT -DCMAKE_BUILD_TYPE=\Community\Common7\\Tools\\VsDevCmd.bat-windows-msvc\bin\\clang-cl.exe" -DCMAKE_ UILD_TYPE=RdDLL -DSHM_ENABLE_TESTING=ON -DSHM_ENABLE_FUZZING=ONÍÍÍ -DÍÍS

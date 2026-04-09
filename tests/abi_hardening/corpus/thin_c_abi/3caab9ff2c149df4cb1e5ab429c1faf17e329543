@@ -1,0 +1,4 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\\Tools\\VsDevCmd.bat" -arch=amd64 -host_arch=amd64
+cmake -S . -B "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySyste "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\\Hostx64\\x64\\clang_rt.asan_dynamic-x86_64.dll" copy /Y "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\\Hostx64\\x64\\clang_rt.asan_dynamic-x86_64.dll" "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_vs_smoke\tests\abi_fuzz" >NUL
+"Dystem_Stable_ObjectDriven\tests\abi_hardening\artifacts\_vs_smoke\\" -print_final_stats=1 -timeout=5 -max_len=4096

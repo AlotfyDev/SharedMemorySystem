@@ -1,0 +1,87 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.10
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- Configuring done (1.0s)
+-- Generating done (3.3s)
+-- Build files have been written to: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/build_fuzz_baseline
+[ 77%] Built target thin_c_abi
+[ 88%] Building CXX object tests/abi_fuzz/CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj
+[100%] Linking CXX executable shm_fuzz_thin_c_abi.exe
+LINK: command "D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\lld-link.exe /nologo @CMakeFiles\shm_fuzz_thin_c_abi.dir\objects1.rsp /out:shm_fuzz_thin_c_abi.exe /implib:shm_fuzz_thin_c_abi.lib /pdb:D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\abi_fuzz\shm_fuzz_thin_c_abi.pdb /version:0.0 /machine:x64 /INCREMENTAL:NO /subsystem:console -fsanitize=fuzzer ..\..\thin_c_abi.lib shell32.lib dbghelp.lib D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\lib\clang\22\lib\windows\clang_rt.asan_dynamic_runtime_thunk-x86_64.lib D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\lib\clang\22\lib\windows\clang_rt.asan_dynamic-x86_64.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST:EMBED,ID=1" failed (exit code 1) with the following output:
+lld-link: warning: ignoring unknown argument '-fsanitize=fuzzer'
+
+lld-link: error: undefined symbol: __sanitizer_cov_trace_const_cmp8
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced 40 more times
+
+
+
+lld-link: error: undefined symbol: __sanitizer_cov_trace_const_cmp4
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced 11 more times
+
+
+
+lld-link: error: undefined symbol: __sanitizer_cov_trace_cmp8
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+>>> referenced 4 more times
+
+
+
+lld-link: error: undefined symbol: __sanitizer_cov_trace_switch
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(LLVMFuzzerTestOneInput)
+
+
+
+lld-link: error: undefined symbol: __sanitizer_cov_8bit_counters_init
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(sancov.module_ctor_8bit_counters)
+
+
+
+lld-link: error: undefined symbol: __sanitizer_cov_pcs_init
+
+>>> referenced by CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj:(sancov.module_ctor_8bit_counters)
+
+
+
+lld-link: error: undefined symbol: main
+
+>>> referenced by D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:78
+
+>>>               msvcrt.lib(exe_main.obj):(int __cdecl invoke_main(void))
+
+>>> referenced by D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+
+>>>               msvcrt.lib(exe_main.obj):(int __cdecl __scrt_common_main_seh(void))
+
+NMAKE : fatal error U1077: 'C:\msys64\mingw64\bin\cmake.exe -E vs_link_exe --msvc-ver=1944 --intdir=CMakeFiles\shm_fuzz_thin_c_abi.dir --rc=C:\PROGRA~2\WI3CF2~1\10\bin\100261~1.0\x64\rc.exe --mt=D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\llvm-mt.exe --manifests -- D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\lld-link.exe /nologo @CMakeFiles\shm_fuzz_thin_c_abi.dir\objects1.rsp @C:\Users\Ahmed\AppData\Local\Temp\nmAAF4.tmp' : return code '0xffffffff'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build.make /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 shm_fuzz_thin_c_abi' : return code '0x2'
+Stop.
+'"D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\\abi_fuzz\\shm_fuzz_thin_c_abi.exe"' is not recognized as an internal or external command,
+operable program or batch file.

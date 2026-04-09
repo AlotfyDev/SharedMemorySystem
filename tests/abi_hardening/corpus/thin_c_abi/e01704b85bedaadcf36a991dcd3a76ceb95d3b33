@@ -1,0 +1,2 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio^2022\Community\Common7\\Tools\\Von7\\Tools\\VsDevCmd.bat" -arch=amd64ndows-msvTING=ON -DSHM_EyNABLE_FUZZING=ON -DSHM_BUILD_THI:N_C_ABI=ON -DSHM_WARNINGS_AS_ERRORS=OFF`-sDevCmd.bat" -arch=amd64ndows-msvTING=ON -DSHM_EyNABLE_FUZZING=ON -DSHM_BUILD_THI:N_C_ABI=ON -DSHM_WARNINGS_AS_ERRORS=OFF`-DSHM_VS_MSCV_R="C:\Program Files\ctDriven\tmp_

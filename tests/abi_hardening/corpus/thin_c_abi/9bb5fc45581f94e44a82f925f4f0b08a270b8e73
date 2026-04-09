@@ -1,0 +1,3 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\2022«««««««««««««««««««°°°°°°°°°°°°°°°°°°Ё°°°°°\Community\Common7\\Tools\\VsDevCmd.bat" -arch=amd64 -host_aоооооооооооооооооооооооооооооооооооaaaaaaaaaaaaaaaaооооооооооооооооооооооооооооооооооооооооооrch=amd62
+cmake -S . -B "D:\CppBridgeVSC\SharedMemoreVSC\SharedMemory\05.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_mt_smoke" --targe% 

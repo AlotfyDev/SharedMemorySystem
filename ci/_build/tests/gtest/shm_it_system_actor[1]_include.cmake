@@ -1,0 +1,5 @@
+if(EXISTS "D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/gtest/shm_it_system_actor[1]_tests.cmake")
+  include("D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/gtest/shm_it_system_actor[1]_tests.cmake")
+else()
+  add_test(shm_it_system_actor_NOT_BUILT shm_it_system_actor_NOT_BUILT)
+endif()

@@ -1,0 +1,10 @@
+testing_domain,component,code_root,primary_surfaces,primary_artifacts,notes
+physical_core,CentralAdmin,src/orchestration/system_actor/central_admin.hpp,create_mapper|delete_mapper|find_mapper|mapper_ids,owns mapper lifecycle in-process,Facade for core ownership and deletion readiness
+physical_core,FileMapper,src/domain/file_mapper/file_mapper.hpp,configure_backing_policy|configure_runtime_capacity|open|close|access_readiness|create_segmentor|delete_segmentor,owns Segmentor containers and backing runtime,Backing/runtime correctness affects every higher layer
+physical_core,Segmentor,src/domain/segmentor/segmentor.hpp,create_package|delete_package|allocate_segment|free_segment|attach_segment|detach_segment,owns extents+segments+packages,Allocation/membership invariants are safety-critical
+physical_core,SegmentsPackage,src/domain/segmentor/segments_package.hpp,attach|detach|contains|segment_ids,package membership set semantics,Membership uniqueness and deletion readiness
+orchestration,SystemActor,src/orchestration/system_actor/system_actor.hpp,administrative|managerial|query|composed,unified in-process owner semantics for external consumers,Actor owns internal handles; callers hold ids only
+interop,ThinCABI,src/interop/thin_c_abi/include/thin_c_abi.h,thin_c_abi_* exported C API + views/results,ABI contract: arg validation + result mapping + logging callback delivery,Must remain transport/protocol thin (no business logic)
+bindings,PythonFFI,bindings/python_ffi,ctypes loader + wrappers,python surface completeness,Should not embed internal handles; ids only
+bindings,CSharpFFI,bindings/csharp_ffi,P/Invoke + safe wrappers,csharp surface completeness,Should not embed internal handles; ids only
+scenarios,E2E_Scenarios,tests/scenarios,scenario harness + certification CSV outputs,certification_output/*.csv,End-to-end behavioral verification layer

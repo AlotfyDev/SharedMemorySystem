@@ -1,0 +1,22 @@
+C4Context
+title SharedMemorySystem - C4 Level 1 System Context
+
+Person(system_owner, "System Owner", "Owns the full SharedMemorySystem lifecycle.")
+Person(admin_consumer, "Administrative Consumer", "Uses administrative surfaces.")
+Person(manager_consumer, "Managerial Consumer", "Uses managerial surfaces.")
+Person(artifact_consumer, "Artifact Consumer", "Uses consuming/artifact-user surfaces.")
+
+System(shared_memory_system, "SharedMemorySystem", "Unified shared-memory runtime with layered ownership model.")
+
+System_Ext(py_host, "Python Host Process", "Runs Python FFI client code.")
+System_Ext(cs_host, "C# Host Process", "Runs C# FFI client code.")
+System_Ext(mql5_host, "MQL5 Host Process (Future)", "Planned future FFI host.")
+
+Rel(system_owner, shared_memory_system, "Owns and governs")
+Rel(admin_consumer, shared_memory_system, "Uses administrative capabilities")
+Rel(manager_consumer, shared_memory_system, "Uses managerial capabilities")
+Rel(artifact_consumer, shared_memory_system, "Uses consuming/artifact operations")
+
+Rel(py_host, shared_memory_system, "Calls unified protocol through Python FFI")
+Rel(cs_host, shared_memory_system, "Calls unified protocol through C# FFI")
+Rel(mql5_host, shared_memory_system, "Calls unified protocol through future MQL5 FFI")

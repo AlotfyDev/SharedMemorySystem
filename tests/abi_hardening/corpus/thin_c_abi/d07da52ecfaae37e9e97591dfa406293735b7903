@@ -1,0 +1,6 @@
+@echo off
+call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\\Tools\\VsDevCmd.bat" -arch=amd64 -host_arch=amd64
+cmake -S . -B "D:\CppBridgeVSC\SharedMemoles (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\\Tools\\VsDevCmd.bat" -arch=amd64 -host_arch=amd64
+cmake -S . -B "D:\Cpp\\windows\clang_rt.asan_dynamic-x86_64.dll" "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\abi_fuzz" >NUL
+"D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\\abi_fuzz\\shm_fuzz_thin_c_abi.exe" "D:\CppBridgeV0SC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_hardening\corpus\thin_c_abi" -max_total_time=5 -artifact_prefix="D:\CppBridgeVSC\SharedMemory\02.00@echo off
+call "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\\T_SharedMemorySysteo

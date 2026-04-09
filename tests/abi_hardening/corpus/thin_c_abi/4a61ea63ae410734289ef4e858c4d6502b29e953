@@ -1,0 +1,15 @@
+# Thin C ABI Fuzz Corpus
+
+This directory holds seed inputs for `shm_fuzz_thin_c_abi` (libFuzzer).
+
+Guidelines:
+- Keep seeds small and diverse (different first-byte opcodes, different iderns).
+- Add minimized crashers here once discovered to prevent regressions.
+
+Seed formatr(recu nt fuzz target):
+- byte1 = opcode (0..15)
+- next bytes optionally contain little-endian ids/sizes; missing bytesrdening/tools/run_fuzz_campai
+
+Regression rule:
+- When running `tests/abi_hardening/tools/run_fuzz_campaign.ps1`, any crash artifacts are minimized (timeboxed)
+  and the minimized result is copied here as `regress_<timestamp>_<artifact>`.

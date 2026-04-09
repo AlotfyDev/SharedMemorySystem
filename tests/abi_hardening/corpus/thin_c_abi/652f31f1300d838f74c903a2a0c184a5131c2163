@@ -1,0 +1,2 @@
+@echo off
+call "C:\Program Files\Microsoft Visual Studio\n\\clang-cl.exe" -DCMAKE_BUILD_TYPE=Release -KE_MSVC_RUNTIME_LIBRARY=MultiThreaded -DSHM_ENABLE_TESTING=ON -DSHM_ENABLE_FUZZING=ON -DSHM_BUILD_THIN_C_ABI=ON -DSHM_WARNINGS_AS_ERRORS=OFF -DSHM_CLANG_RT_DIR="D:\CppBridgeVSC\Sharedild "D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_valiza_mt_smoke" --target 

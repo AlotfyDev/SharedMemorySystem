@@ -1,0 +1,12 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.10
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- Configuring done (0.9s)
+-- Generating done (2.4s)
+-- Build files have been written to: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/build_fuzz_vs_smoke2
+[ 77%] Built target thin_c_abi
+[100%] Built target shm_fuzz_thin_c_abi
+ParseDictionaryFile: error in line 1
+		"\001\000\000\000\000\000\003\261"
+

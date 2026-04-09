@@ -1,0 +1,10 @@
+source_path,destination_path,item_type,status,notes
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.00_IPC_Physic_Core","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\core\ipc_physical_core",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.00_SupportingTypes","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\domain\supporting_types",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.01_SegmentorLevel","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\domain\segmentor",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.02_FileMapperLevel","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\domain\file_mapper",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.03_System_Actor_Level","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\orchestration\system_actor",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.04_Thin_C_ABI_Baseline","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\src\interop\thin_c_abi",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.05_Bindings\python_ffi","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\bindings\python_ffi",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.05_Bindings\csharp_ffi","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\bindings\csharp_ffi",directory,copied,object-driven mapped copy
+"D:\CppBridgeVSC\SharedMemory\01.01_SharedMemorySystem_V2\00.06_Tests","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests",directory,copied,object-driven mapped copy

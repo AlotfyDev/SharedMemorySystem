@@ -1,0 +1,33 @@
+C4Container
+title SharedMemorySystem - C4 Level 2 Container View
+
+Person(system_owner, "System Owner", "System administrative owner")
+Person(admin_consumer, "Administrative Consumer", "Admin surface client")
+Person(manager_consumer, "Managerial Consumer", "Managerial surface client")
+Person(artifact_consumer, "Artifact Consumer", "Consuming/artifact-user client")
+
+System_Boundary(sms, "SharedMemorySystem") {
+    Container(central_admin, "CentralAdmin Container", "C++ <<GovernanceOwner>>", "Whole-system administrative facade over lower-stack truth.")
+    Container(lower_stack, "Lower Stack Container", "C++ <<RuntimeOwner>>", "FileMapper -> Segmentor -> SegmentsPackage ownership chain.")
+    Container(system_actor, "System Actor Container", "C++ <<Representative>>", "In-process representative of external/interprocess owner side.")
+    Container(thin_c_abi, "Thin C ABI Container", "C ABI <<ThinBoundary>>", "Thin primitive/struct protocol boundary and unified entry.")
+    Container(py_ffi, "Python FFI Container", "Python <<HostAdapter>>", "Host adapter exposing admin/manager/consuming APIs.")
+    Container(cs_ffi, "C# FFI Container", "C# <<HostAdapter>>", "Host adapter exposing admin/manager/consuming APIs.")
+    ContainerDb(file_backing, "File Backing Runtime", "OS files <<RuntimeResource>>", "Shared memory backing and runtime file resources.")
+}
+
+Rel(system_owner, central_admin, "Administrative governance")
+Rel(admin_consumer, py_ffi, "Administrative calls")
+Rel(admin_consumer, cs_ffi, "Administrative calls")
+Rel(manager_consumer, py_ffi, "Managerial calls")
+Rel(manager_consumer, cs_ffi, "Managerial calls")
+Rel(artifact_consumer, py_ffi, "Consuming/artifact calls")
+Rel(artifact_consumer, cs_ffi, "Consuming/artifact calls")
+
+Rel(central_admin, lower_stack, "Owns and resolves mapper roots")
+Rel(lower_stack, file_backing, "Uses backing storage and runtime files")
+Rel(system_actor, central_admin, "Resolves ownership state via administrative root")
+Rel(system_actor, lower_stack, "Coordinates layer operations")
+Rel(thin_c_abi, system_actor, "Protocol dispatch target")
+Rel(py_ffi, thin_c_abi, "C ABI calls")
+Rel(cs_ffi, thin_c_abi, "C ABI calls")

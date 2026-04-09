@@ -1,0 +1,49 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.10
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- The C compiler identification is Clang 22.1.2 with MSVC-like command-line
+-- The CXX compiler identification is Clang 22.1.2 with MSVC-like command-line
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/CppBridgeVSC/SharedMemory/Dependencies/clang+llvm-22.1.2-x86_64-pc-windows-msvc/bin/clang-cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/CppBridgeVSC/SharedMemory/Dependencies/clang+llvm-22.1.2-x86_64-pc-windows-msvc/bin/clang-cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python3: C:/ProgramData/anaconda3/python.exe (found version "3.13.5") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Configuring done (14.0s)
+-- Generating done (0.5s)
+-- Build files have been written to: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/build_fuzz_baseline
+[ 11%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_handles.cpp.obj
+[ 22%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_administrative.cpp.obj
+[ 33%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_managerial.cpp.obj
+[ 44%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_query.cpp.obj
+[ 55%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_enumeration.cpp.obj
+[ 66%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_composed.cpp.obj
+[ 77%] Linking CXX shared library thin_c_abi.dll
+[ 77%] Built target thin_c_abi
+[ 88%] Building CXX object tests/abi_fuzz/CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj
+clang-cl: warning: unknown argument ignored in clang-cl: '-fno-omit-frame-pointer' [-Wunknown-argument]
+clang-cl: error: invalid argument '-MDd' not allowed with '-fsanitize=address'
+clang-cl: note: AddressSanitizer doesn't support linking with debug runtime libraries yet
+NMAKE : fatal error U1077: 'C:\msys64\mingw64\bin\cmake.exe -E cmake_cl_compile_depends --dep-file=CMakeFiles\shm_fuzz_thin_c_abi.dir\thin_c_abi_fuzz_target.cpp.obj.d --working-dir=D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\abi_fuzz --filter-prefix="Note: including file: " -- D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\clang-cl.exe @C:\Users\Ahmed\AppData\Local\Temp\nm5D11.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build.make /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 shm_fuzz_thin_c_abi' : return code '0x2'
+Stop.
+'"D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\\abi_fuzz\\shm_fuzz_thin_c_abi.exe"' is not recognized as an internal or external command,
+operable program or batch file.

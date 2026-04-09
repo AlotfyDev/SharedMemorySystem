@@ -1,0 +1,11 @@
+generated_utc,run_id,test_id,status,expected,actual,notes
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_1,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_2,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_3,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_4,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_5,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_6,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_7,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_8,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_9,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"
+2026-04-09T13:47:08Z,2026-04-09T13:47:08Z,ABI_CAMPAIGN_001.seed_10,pass,"no crash; deterministic result codes; enum validation holds","ok","ok"

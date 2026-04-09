@@ -1,0 +1,45 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.10
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- Configuring done (0.9s)
+-- Generating done (1.5s)
+-- Build files have been written to: D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/tmp_validation/build_fuzz_baseline
+[ 11%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_handles.cpp.obj
+[ 22%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_administrative.cpp.obj
+[ 33%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_managerial.cpp.obj
+[ 44%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_query.cpp.obj
+[ 55%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_enumeration.cpp.obj
+[ 66%] Building CXX object CMakeFiles/thin_c_abi.dir/src/interop/thin_c_abi/src/thin_c_abi_composed.cpp.obj
+[ 77%] Linking CXX shared library thin_c_abi.dll
+[ 77%] Built target thin_c_abi
+[ 88%] Building CXX object tests/abi_fuzz/CMakeFiles/shm_fuzz_thin_c_abi.dir/thin_c_abi_fuzz_target.cpp.obj
+clang-cl: warning: unknown argument ignored in clang-cl: '-fno-omit-frame-pointer' [-Wunknown-argument]
+D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_fuzz\thin_c_abi_fuzz_target.cpp(118,69): error: unknown type name 'thin_c_abi_memory_offset'
+  118 |                 r = thin_c_abi_create_segmentor(h, mid, static_cast<thin_c_abi_memory_offset>(base), static_cast<thin_c_abi_memory_size>(cap % (1024 * 1024)), &out);
+      |                                                                     ^
+D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_fuzz\thin_c_abi_fuzz_target.cpp(118,114): error: unknown type name 'thin_c_abi_memory_size'; did you mean 'thin_c_abi_actor_id'?
+  118 |                 r = thin_c_abi_create_segmentor(h, mid, static_cast<thin_c_abi_memory_offset>(base), static_cast<thin_c_abi_memory_size>(cap % (1024 * 1024)), &out);
+      |                                                                                                                  ^~~~~~~~~~~~~~~~~~~~~~
+      |                                                                                                                  thin_c_abi_actor_id
+D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\..\src\interop\thin_c_abi\include\thin_c_abi\../thin_c_abi_types.h(10,18): note: 'thin_c_abi_actor_id' declared here
+   10 | typedef uint64_t thin_c_abi_actor_id;
+      |                  ^
+D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_fuzz\thin_c_abi_fuzz_target.cpp(140,74): error: unknown type name 'thin_c_abi_memory_size'; did you mean 'thin_c_abi_actor_id'?
+  140 |                 r = thin_c_abi_allocate_segment(h, mid, sid, static_cast<thin_c_abi_memory_size>(sz % 4096), &out);
+      |                                                                          ^~~~~~~~~~~~~~~~~~~~~~
+      |                                                                          thin_c_abi_actor_id
+D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\..\src\interop\thin_c_abi\include\thin_c_abi\../thin_c_abi_types.h(10,18): note: 'thin_c_abi_actor_id' declared here
+   10 | typedef uint64_t thin_c_abi_actor_id;
+      |                  ^
+3 errors generated.
+NMAKE : fatal error U1077: 'C:\msys64\mingw64\bin\cmake.exe -E cmake_cl_compile_depends --dep-file=CMakeFiles\shm_fuzz_thin_c_abi.dir\thin_c_abi_fuzz_target.cpp.obj.d --working-dir=D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\abi_fuzz --filter-prefix="Note: including file: " -- D:\CppBridgeVSC\SharedMemory\Dependencies\clang+llvm-22.1.2-x86_64-pc-windows-msvc\bin\clang-cl.exe @C:\Users\Ahmed\AppData\Local\Temp\nm77B8.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build.make /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 tests\abi_fuzz\CMakeFiles\shm_fuzz_thin_c_abi.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 shm_fuzz_thin_c_abi' : return code '0x2'
+Stop.
+'"D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tmp_validation\build_fuzz_baseline\tests\\abi_fuzz\\shm_fuzz_thin_c_abi.exe"' is not recognized as an internal or external command,
+operable program or batch file.

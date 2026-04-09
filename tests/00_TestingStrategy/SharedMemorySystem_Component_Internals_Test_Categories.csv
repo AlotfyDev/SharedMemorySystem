@@ -1,0 +1,37 @@
+component,category,invariant_or_rule,target_file,intended_layer,planned_tests,notes
+SegmentsPackage,Membership Set Semantics,attach is idempotent-per-segment (no duplicates),src/domain/segmentor/segments_package.hpp,L0,"UT-PKG-001|S-002","Second attach must fail as duplicate membership"
+SegmentsPackage,Membership Set Semantics,detach fails when membership is absent,src/domain/segmentor/segments_package.hpp,L0,"UT-PKG-002|S-003","Absent detach should map to NOT_FOUND"
+SegmentsPackage,Deletion Readiness,empty==true iff membership_count==0,src/domain/segmentor/segments_package.hpp,L0,"UT-PKG-003|S-010","Non-empty package must block deletion"
+
+Segmentor,Allocation Safety,allocate(size=0) is invalid_argument,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-001","Hard reject size=0 to prevent undefined behavior"
+Segmentor,Allocation Safety,allocate fails if segment_id already exists,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-002","Already-exists must not corrupt extent list"
+Segmentor,Allocation Safety,allocate fails when insufficient free extents,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-003|S-001","Capacity enforcement is safety critical"
+Segmentor,Extent Management,free returns extents and merges adjacent extents,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-004","Post-free allocation should reuse merged extents deterministically"
+Segmentor,Attachment Safety,free_segment is rejected when attached!=0,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-005|S-009","Must protect against freeing live/attached memory"
+Segmentor,Attachment Safety,attach requires package exists and segment exists,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-006","Both missing cases must map to NOT_FOUND"
+Segmentor,Attachment Safety,attach rejects duplicate membership,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-007|S-002","Package membership must remain a set"
+Segmentor,Attachment Safety,attach rejects already-attached segment (attached!=0) as invalid_state,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-008|S-011","Prevents multiple-owners/multi-package attachment"
+Segmentor,Deletion Readiness,delete_package blocked when non-empty,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-009|S-010","Deletion readiness is a strict gating rule"
+Segmentor,Deletion Readiness,empty_for_deletion true iff packages empty and segments empty,src/domain/segmentor/segmentor.hpp,L0,"UT-SEG-010","Segmentor deletion gating must be consistent"
+
+FileMapper,Backing Policy Validation,policy path/mode validation rejects invalid path,src/core/ipc_physical_core/file_backing_policy.hpp,L1,"UT-MAP-001","Detects PATH_INVALID early"
+FileMapper,Runtime Configuration,configure_* rejected after open (invalid_state),src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-002|S-013","Policy mutation after open is a spec/impl gate"
+FileMapper,Runtime Configuration,open requires runtime_capacity!=0 (invalid_argument),src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-003","Refuse open with missing runtime configuration"
+FileMapper,Runtime Lifecycle,open/close transitions preserve readiness projection,src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-004|S-004","Readiness is externally visible contract"
+FileMapper,Child Ownership,create_segmentor rejects already_exists,src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-005","Must not overwrite segmentor state"
+FileMapper,Deletion Readiness,deletion_ready true iff no segmentors exist,src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-006|S-008","Blocks mapper deletion while children exist"
+FileMapper,Child Ownership,delete_segmentor blocked when not empty_for_deletion,src/domain/file_mapper/file_mapper.hpp,L1,"UT-MAP-007","Propagates blocked_by_children from segmentor"
+
+CentralAdmin,Core Ownership,create_mapper rejects already_exists,src/orchestration/system_actor/central_admin.hpp,L1,"UT-ADM-001","No duplicate mapper IDs in core registry"
+CentralAdmin,Core Ownership,delete_mapper returns not_found for unknown id,src/orchestration/system_actor/central_admin.hpp,L1,"UT-ADM-002|S-007","Unknown ids must be coherent"
+CentralAdmin,Deletion Readiness,delete_mapper blocked if mapper deletion_ready==false,src/orchestration/system_actor/central_admin.hpp,L1,"UT-ADM-003|S-008","Central gating of core deletion policy"
+CentralAdmin,Enumeration,mapper_ids returns all live ids and only live ids,src/orchestration/system_actor/central_admin.hpp,L1,"UT-ADM-004","Used by higher-level enumeration surfaces"
+
+SystemActor,Surface Separation,administrative vs managerial vs consuming surfaces remain distinct and consistent,src/orchestration/system_actor/system_actor.hpp,L2,"IT-ACTOR-001","Enforced via component-level integration tests"
+SystemActor,Result Mapping,actor_result_code maps to thin_c_abi_result_code 1:1,src/orchestration/system_actor/Actor_Result/actor_result.hpp,L2,"IT-ACTOR-002","Load-bearing for deterministic scenario expectations"
+SystemActor,Composed Happy Path,composed interface produces consistent ids and delegates correctly,src/orchestration/system_actor/Composed_Interface/composed_interface.hpp,L2,"IT-ACTOR-003","Composed operations must not bypass policy gates"
+
+ThinCABI,Token Semantics,external handle token carries ActorId only; state stored in registry,src/interop/thin_c_abi/src/thin_c_abi_internal_bridge.hpp,L3,"UT-ABI-001","Transport-thin compliance: no internal handles leak"
+ThinCABI,Argument Validation,null handles/out pointers rejected deterministically,src/interop/thin_c_abi/src/thin_c_abi_*.cpp,L3,"UT-ABI-002|S-006","Strict boundary contract"
+ThinCABI,View Correctness,query/enumeration views reflect internal state consistently,src/interop/thin_c_abi/src/thin_c_abi_query.cpp,L3,"UT-ABI-003|S-012","Observed state must be stable and accurate"
+ThinCABI,Logging Contract,callback delivery preserves fields and message,src/interop/thin_c_abi/src/thin_c_abi_handles.cpp,L3,"UT-ABI-004|S-005","Critical for ABI logger runtime"

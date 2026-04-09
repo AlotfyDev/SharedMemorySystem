@@ -1,0 +1,2 @@
+generated_utc,gate_id,status,toolchain,seconds,corpus_dir,artifact_dir,log_path
+2026-04-09T11:38:42Z,PR-GATE-ABI-004,pass,clang-cl/libFuzzer,2,"D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_hardening\corpus\thin_c_abi","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_hardening\artifacts\_smoke","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\abi_hardening\artifacts\_smoke\fuzz_stdout.txt"

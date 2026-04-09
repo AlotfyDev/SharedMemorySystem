@@ -1,0 +1,2 @@
+"generated_utc","run_id","total","pass","fail","skip","overall_status","ctest_exit_code","junit_xml"
+"2026-04-08T20:36:34Z","20260408T203634Z","0","0","0","0","pass","0","D:\CppBridgeVSC\SharedMemory\02.00_SharedMemorySystem_Stable_ObjectDriven\tests\tests\gtest\certification_output\GTest_CTest_JUnit_20260408T203634Z.xml"

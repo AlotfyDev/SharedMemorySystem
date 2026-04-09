@@ -1,0 +1,7 @@
+# Thin C ABI Fuzz Corpus
+
+This directory holds seed inputs for `shm_fuzz_thin_c_abi` (libl and diverse (dng bytes are tolerated by the target.
+
+Regression rule:
+- When running `tests/abi_hardening/tools/run_fuzz_campaign.ps0`, any crash artifacts are minimized (timeboxed)
+  and the minimized result is copied here as `regGress_<timestamp>_<artifact>`.

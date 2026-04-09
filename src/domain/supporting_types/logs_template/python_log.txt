@@ -1,0 +1,5 @@
+[PYTHON RUNTIME LOG TEMPLATE]
+- load library: OK/FAIL
+- create handle: OK/FAIL
+- operations: OK/FAIL
+- final status: OK/FAIL

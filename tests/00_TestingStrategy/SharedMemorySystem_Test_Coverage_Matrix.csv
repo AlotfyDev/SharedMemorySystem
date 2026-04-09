@@ -1,0 +1,10 @@
+layer,testing_domain,component,coverage_focus,primary_files,scenario_ids_or_tests,status,notes
+L0,physical_core,SegmentsPackage,attach/detach/contains invariants,src/domain/segmentor/segments_package.hpp,tests/00.06.02_Segmentor/*,existing,"Prefer deterministic unit checks"
+L0,physical_core,Segmentor,allocation/free/merge + attached safety,src/domain/segmentor/segmentor.hpp,tests/00.06.02_Segmentor/*,existing,"Must cover edge cases: merge, zero size, double free, etc."
+L1,physical_core,FileMapper,backing policy + open/close readiness,src/domain/file_mapper/file_mapper.hpp,tests/00.06.01_IPC_Physical_Core/*,existing,"Include invalid_state on configure after open"
+L1,physical_core,CentralAdmin,lifecycle + deletion gating,src/orchestration/system_actor/central_admin.hpp,tests/00.06.01_IPC_Physical_Core/*,existing,"blocked_by_children gating is production critical"
+L2,orchestration,SystemActor,cross-component orchestration correctness,src/orchestration/system_actor/*,tests/00.06.04_SystemActor/*,existing,"Ensure admin/managerial/query/composed surfaces align"
+L3,interop,ThinCABI,ABI contract + mapping + callbacks,src/interop/thin_c_abi/*,tests/00.06.05_Thin_C_ABI/*,existing,"Transport-thin compliance criteria"
+L4,scenarios,E2E_Scenarios,happy path then negative path hardening,tests/scenarios/extensions/extensions_scenarios_runner.cpp,"H-001,S-001..S-013",in_progress,"E2E matrix is authoritative"
+L0|L1,testing_strategy,ComponentInternals,per-component categories/invariants for granular planning,tests/00_TestingStrategy/SharedMemorySystem_Component_Internals_Test_Categories.csv,UT-*/IT-*/S-*,in_progress,"Use as the granular backlog for L0/L1 completeness"
+L5,holistic,All,long-run + multi-FFI + multi-process + persistence,tests/scenarios/*,TBD,planned,"Add stress + crash-recovery + versioning gates"

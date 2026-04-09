@@ -1,0 +1,16 @@
+component,header_path,source_path,status,notes
+umbrella,include/thin_c_abi/thin_c_abi.h,N/A,forwarding_header,Canonical umbrella header for stable include path
+common,include/Thin_C_Abi_Common_H/thin_c_abi_common.h,N/A,header_only_contract,Macro/ABI decoration contract
+result,include/Thin_C_Abi_Result_H/thin_c_abi_result.h,N/A,wrapper_alias,Compatibility alias to thin_c_abi_extension_results.h
+result,include/Thin_C_Abi_Result_H/thin_c_abi_extension_results.h,N/A,header_only_contract,Result codes and thin_c_abi_result struct
+types,include/Thin_C_Abi_Types_H/thin_c_abi_types.h,N/A,header_only_contract,ABI types/views contract
+handles,include/Thin_C_Abi_Handles_H/thin_c_abi_handles.h,src/Thin_C_Abi_Handles/thin_c_abi_handles.cpp,synced,Handle lifecycle and logger registration
+administrative,include/Thin_C_Abi_Adminstrative_H/thin_c_abi_administrative.h,src/Thin_C_Abi_Adminstrative/thin_c_abi_administrative.cpp,synced,Mapper lifecycle administrative surface
+managerial,include/Thin_C_Abi_Managerial_H/thin_c_abi_managerial.h,src/Thin_C_Abi_Managerial/thin_c_abi_managerial.cpp,synced,Segmentor/package/segment mutation surface
+query,include/Thin_C_Abi_Query_H/thin_c_abi_query.h,src/Thin_C_Abi_Query/thin_c_abi_query.cpp,synced,Read/query surface for mapper/segment/package
+enumeration,include/Thin_C_Abi_Enumeration_H/thin_c_abi_enumeration.h,src/Thin_C_Abi_Enumeration/thin_c_abi_enumeration.cpp,synced,Enumeration surface and buffer-fill semantics
+composed,include/Thin_C_Abi_Composed_H/thin_c_abi_composed.h,src/Thin_C_Abi_Composed/thin_c_abi_composed.cpp,synced,Composed helper operations
+logging_contract,include/Thin_C_Abi_Logging_Contract/thin_c_abi_logging_contract.h,N/A,header_only_contract,C sink contracts and log records
+extension_views,include/Thin_C_Abi_Extension_Views/thin_c_abi_extension_views.h,N/A,header_only_contract,Extension view contracts
+extension_translation,include/Thin_C_Abi_Extension_Translation/thin_c_abi_extension_translation.h,N/A,header_only_contract,Extension translation contract
+internal_bridge_impl,src/Thin_C_Abi_Internal_Bridge/thin_c_abi_internal_bridge.hpp,N/A,header_only_implementation,Intentional header-only bridge implementation used by ABI wrappers

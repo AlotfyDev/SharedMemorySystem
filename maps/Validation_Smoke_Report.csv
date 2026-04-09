@@ -1,0 +1,5 @@
+validation_scope,target,status,evidence,notes
+cpp_smoke_compile,src/interop/thin_c_abi/src/*.cpp,pass,CPP_UNITS_COMPILED=6,compiled after flattening; warnings remain but no errors
+python_syntax_compile,bindings/python_ffi/**,pass,python -m compileall succeeded after python flatten,no syntax errors reported
+csharp_smoke_build,bindings/csharp_ffi/**,pass,dotnet build CSharpFfiSmoke.csproj succeeded after non-cpp flatten,temporary project under tmp_validation/csharp_smoke
+scenario_runtime_proof,S-001..S-005,blocked,no executable harness in draft test tree,only markdown scenario documents present in draft

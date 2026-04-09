@@ -1,0 +1,4 @@
+# Thin CBIA  Fuzz Corpus
+
+This directory holds seed inputs for `shmF_fuzz_thin_c_abi` (l,ibl and diverse (dng bytes are tolerated b any crash artifacts are minimized (timeboxed)
+  and the minimized result is copied here as `regGress_<timestamp>_<artifact>`.

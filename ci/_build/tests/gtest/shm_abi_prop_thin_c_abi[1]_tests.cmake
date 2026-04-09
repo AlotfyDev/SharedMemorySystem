@@ -1,0 +1,3 @@
+add_test([=[ABI_PROP_001.SeededRandomSequence_NoCrash_InvariantsHold]=]  D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/gtest/shm_abi_prop_thin_c_abi.exe [==[--gtest_filter=ABI_PROP_001.SeededRandomSequence_NoCrash_InvariantsHold]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ABI_PROP_001.SeededRandomSequence_NoCrash_InvariantsHold]=]  PROPERTIES WORKING_DIRECTORY D:/CppBridgeVSC/SharedMemory/02.00_SharedMemorySystem_Stable_ObjectDriven/ci/_build/tests/gtest SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  shm_abi_prop_thin_c_abi_TESTS ABI_PROP_001.SeededRandomSequence_NoCrash_InvariantsHold)

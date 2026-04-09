@@ -1,0 +1,3 @@
+check_id,area,rule,gate_contracts,verification,artifacts,owner,status,notes
+ACC-LOG-001,Logging,"Logging is outbound-only; callbacks are no-reentrancy (must not call back into thin_c_abi_* APIs)",CT-ABI-007|CT-ABI-008,"Run ctest certification + inspect GTest_CTest_Certification.csv for UT-ABI-004 + CT-FFI-*; review doc rule",tests/gtest/certification_output/GTest_CTest_*.csv,ThinCABI,implemented,"Formal rule: see docs/SharedMemorySystem_Logging_Contract.md"
+

@@ -1,0 +1,36 @@
+C4Component
+title SharedMemorySystem - C4 Level 3 Component View (Runtime Core)
+
+Container_Boundary(runtime_core, "SharedMemorySystem Runtime Core") {
+    Component(ipc_physical_core_comp, "IPC Physical Core", "C++ shared substrate <<SharedSubstrate>>", "Shared contracts, ids, readiness/result primitives.")
+    Component(central_admin_comp, "CentralAdmin", "C++ class <<GovernanceOwner>>", "Administrative facade and root registry for mappers.")
+    Component(file_mapper_comp, "FileMapper", "C++ class <<RuntimeOwner>>", "Mapper lifecycle, readiness, and segmentor registry.")
+    Component(segmentor_comp, "Segmentor", "C++ class <<RuntimeOwner>>", "Segment allocation, package management, membership control.")
+    Component(segments_package_comp, "SegmentsPackage", "C++ class <<RuntimeOwner>>", "Attached segment set and membership integrity.")
+    Component(system_actor_comp, "System Actor", "C++ component family <<Representative>>", "In-process external-owner representative.")
+    Component(thin_abi_comp, "Thin C ABI", "C ABI exports <<ThinBoundary>>", "Thin protocol entrypoint and host-facing binary boundary.")
+    Component(py_adapter_comp, "Python FFI Adapter", "Python modules <<HostAdapter>>", "Python adaptation of admin/manager/consuming APIs.")
+    Component(cs_adapter_comp, "C# FFI Adapter", "C# modules <<HostAdapter>>", "C# adaptation of admin/manager/consuming APIs.")
+    Component(extension_logging_comp, "Extension + Logging Subsystem", "Cross-cutting contract", "First-class VNext semantics/logging/proof spine.")
+}
+
+Rel(ipc_physical_core_comp, central_admin_comp, "Provides shared primitives/contracts")
+Rel(ipc_physical_core_comp, file_mapper_comp, "Provides shared primitives/contracts")
+Rel(central_admin_comp, file_mapper_comp, "Creates/resolves/deletes mapper roots")
+Rel(file_mapper_comp, segmentor_comp, "Owns segmentor instances")
+Rel(segmentor_comp, segments_package_comp, "Owns package membership state")
+Rel(system_actor_comp, central_admin_comp, "Administrative root access")
+Rel(system_actor_comp, file_mapper_comp, "Managerial and query operations")
+Rel(system_actor_comp, segmentor_comp, "Segment/package operations")
+Rel(thin_abi_comp, system_actor_comp, "Thin protocol dispatch")
+Rel(py_adapter_comp, thin_abi_comp, "ABI bindings")
+Rel(cs_adapter_comp, thin_abi_comp, "ABI bindings")
+
+Rel(extension_logging_comp, central_admin_comp, "Administrative semantics and event origin")
+Rel(extension_logging_comp, file_mapper_comp, "Readiness and mapper-state semantics")
+Rel(extension_logging_comp, segmentor_comp, "Allocation and membership semantics")
+Rel(extension_logging_comp, segments_package_comp, "Package-level membership semantics")
+Rel(extension_logging_comp, system_actor_comp, "Surface projection and propagation")
+Rel(extension_logging_comp, thin_abi_comp, "Protocol-level view/result projection + callback registration")
+Rel(extension_logging_comp, py_adapter_comp, "Python callback adaptation")
+Rel(extension_logging_comp, cs_adapter_comp, "C# callback adaptation")
